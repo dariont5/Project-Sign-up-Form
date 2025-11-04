@@ -22,7 +22,6 @@ body {
 
 section.left {
     flex: 1 1 0;
-    border: black solid 1px;
     position: relative;
     overflow: hidden;
     background: url(images/halie-west-25xggax4bSA-unsplash.jpg) center / auto 100%;
@@ -32,7 +31,6 @@ section.left {
 .banner {
     position: absolute;
     top: 30%;
-    border: black solid 1px;
     height: fit-content;
     display: flex;
     width: 100%;
@@ -71,5 +69,4 @@ section.left {
 
 section.right {
     flex: 2 2 0;
-    border: black solid 1px;
 }

@@ -11,16 +11,23 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-size: 24px;
+    font-size: 16px;
 }
 
 body {
-    font-family: norsebold, sans-serif;
     display: flex;
     height: 100vh;
 }
 
+p,
+span,
+em,
+strong {
+    font-size: inherit;
+}
+
 section.left {
+    font-family: norsebold, sans-serif;
     flex: 1 1 0;
     position: relative;
     overflow: hidden;
@@ -41,12 +48,12 @@ section.left {
 }
 
 .banner img {
-    width: 3rem;
-    height: 3rem;
+    width: 4.5rem;
+    height: 4.5rem;
 }
 
 .banner span {
-    font-size: 3rem;
+    font-size: 4.5rem;
     color: white;
 }
 
@@ -69,4 +76,101 @@ section.left {
 
 section.right {
     flex: 2 2 0;
+    display: flex;
+    background-color: #d3d3d310;
+}
+
+.right .top {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.3rem;
+    font-weight: 700;
+    position: relative;
+    height: 35%;
+    font-size: 1.2rem;
+    padding-left: 5%;
+    background-color: transparent;
+}
+
+.top p {
+    position: relative;
+    top: 50%;
+}
+
+.right .mid {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 30%;
+    padding-left: 5%;
+    padding-top: 3%;
+    border-top: 1px solid lightgray;
+    border-bottom: 1px solid lightgray;
+    box-shadow: 3px 3px 10px lightgray;
+    background-color: white;
+    font-weight: 550;
+}
+
+.inline-block {
+    display: inline-block;
+}
+
+.form-row {
+    margin-top: 20px;
+}
+
+.form-row > div + div {
+    margin-left: 70px;
+}
+
+.mid label {
+    display: block;
+    font-size: .7rem;
+    letter-spacing: .07rem;
+}
+
+.mid input {
+    border: lightgray solid 1px;
+    border-radius: 5px;
+    padding: 2px 10px 2px 10px;
+    box-shadow: 2px 2px 10px lightgray;
+}
+
+.mid input:focus {
+    appearance: none;
+    outline: cornflowerblue 2px solid;
+    box-shadow: 2px 2px 15px gray;
+}
+
+.mid input:invalid {
+    outline: #ff000077 2px solid;
+}
+
+.right .bottom {
+    height: 25%;
+    padding-left: 5%;
+    background-color: transparent;
+    padding-top: 4%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.right button[type='submit'] {
+    all: unset;
+    display: inline-block;
+    appearance: none;
+    padding: 10px 50px;
+    font-weight: 700;
+    background-color: #596d48;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+    box-shadow: #596d48 0px 0px 1px;
+}
+
+.right .bottom p {
+    margin-top: 30px;
+}
+
+.right .bottom a,
+.right .bottom a:visited {
+    text-decoration: none;
+    color: #596d48;
+    font-weight: 900;
 }
